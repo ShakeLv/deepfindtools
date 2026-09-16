@@ -4123,6 +4123,24 @@
       "status": "published",
       "featured": false,
       "isNew": false
+    },
+    {
+      "id": "aitoolsradar",
+      "detailUrl": "https://aitoolsradar.com/",
+      "url": "https://aitoolsradar.com/",
+      "summary": "AI工具导航与产业资讯平台，帮助用户发现、对比和追踪AI产品",
+      "name": "AI Tools Radar",
+      "logo": "https://www.google.com/s2/favicons?domain=aitoolsradar.com&sz=128",
+      "logoRemote": "https://www.google.com/s2/favicons?domain=aitoolsradar.com&sz=128",
+      "category": "search",
+      "tags": [
+        "AI搜索引擎",
+        "AI工具导航",
+        "AI资讯"
+      ],
+      "status": "published",
+      "featured": false,
+      "isNew": true
     }
   ],
   "news": [

@@ -4122,6 +4122,24 @@
       "featured": false,
       "detailUrl": "https://ai-bot.cn/sites/10847.html",
       "logoRemote": "https://ai-bot.cn/wp-content/uploads/2024/04/youyan-icon.png"
+    },
+    {
+      "id": "aitoolsradar",
+      "url": "https://aitoolsradar.com/",
+      "logo": "https://www.google.com/s2/favicons?domain=aitoolsradar.com&sz=128",
+      "name": "AI Tools Radar",
+      "tags": [
+        "AI搜索引擎",
+        "AI工具导航",
+        "AI资讯"
+      ],
+      "isNew": true,
+      "status": "published",
+      "summary": "AI工具导航与产业资讯平台，帮助用户发现、对比和追踪AI产品",
+      "category": "search",
+      "featured": false,
+      "detailUrl": "https://aitoolsradar.com/",
+      "logoRemote": "https://www.google.com/s2/favicons?domain=aitoolsradar.com&sz=128"
     }
   ],
   "news": [
